@@ -1,0 +1,13 @@
+.header p{
+    margin-bottom: 30px;;
+}
+.btn-group a{
+    background-color: rgb(22, 16, 105);
+    color: inherit;
+    color: azure;
+    border-radius: 10px;
+    padding: 10px 12px;
+    width: 90px;
+    text-decoration: none;
+
+}
